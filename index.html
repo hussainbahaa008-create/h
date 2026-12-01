@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Daily Free Time Calculator</title>
+    <link rel="stylesheet" href="pr3.css">
+</head>
+<body>
+
+    <div class="cal">
+
+        <h1>Daily Free Time Calculator</h1>
+        <p>Find out how much free time you got!!</p>
+
+        <div class="inp">
+            <label for="sleep">Sleeping Hours</label>
+            <input type="number" id="sleep" min="0" max="24" placeholder="Hours">
+            <label for="university">University Hours</label>
+
+            <input type="number" id="university" min="0" max="24" placeholder="Hours">
+            <label for="study">Studying Hours</label>
+            <input type="number" id="study" min="0" max="24" placeholder="Hours">
+            <label for="eating">Eating Hours</label>
+
+            <input type="number" id="eating" min="0" max="24" placeholder="Hours">
+        </div>
+
+<button id="calculate">Calculate Free Time</button>
+
+  <div class="calculated">
+            <h2>Your Free Time</h2>
+            <h1 id="answer">Hours</h1>
+            <p id="message">Enter your daily activities to begin.</p>
+        </div>
+
+    </div>
+
+    <script src="pr3.js"></script>
+
+</body>
+</html>

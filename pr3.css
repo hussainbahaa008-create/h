@@ -1,0 +1,58 @@
+body {
+    font-family: Arial;
+    background-color: beige;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+}
+
+.cal {
+    background-color: teal;
+    width: 350px;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.inp {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    gap: 8px;
+}
+
+input {
+    padding: 10px;
+    border: 0.5px solid darkblue;
+    border-radius: 5px;
+}
+
+button {
+  transition: 0.5s;
+
+    margin-top: 20px;
+    padding: 10px;
+    width: 90%;
+    background-color: darkgreen;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+  transform: scale(1.1);
+    background-color: lightgreen;
+}
+
+.calculated {
+    margin-top: 20px;
+    background-color: #eeeeee;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+#answer {
+    color: green;
+}
